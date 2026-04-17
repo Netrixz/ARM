@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ARM HR - Dashboard</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <nav class="sidebar">
+            <div class="sidebar-header">
+                <h2>ARM HR</h2>
+            </div>
+            <ul class="sidebar-menu">
+                <li><a href="/dashboard" class="active">Dashboard</a></li>
+                <li><a href="/employees">Employees</a></li>
+                <li><a href="/departments">Departments</a></li>
+                <li><a href="/positions">Positions</a></li>
+                <li><a href="/profile">Profile</a></li>
+                <li><a href="/admin" id="adminLink" style="display: none;">Administration</a></li>
+                <li><a href="/logout">Logout</a></li>
+            </ul>
+        </nav>
+        
+        <main class="main-content">
+            <header class="header">
+                <h1>Dashboard</h1>
+                <div class="user-info">
+                    <span id="currentUser"></span>
+                </div>
+            </header>
+            
+            <div class="dashboard-stats">
+                <div class="stat-card">
+                    <h3>Total Employees</h3>
+                    <p id="totalEmployees">0</p>
+                </div>
+                <div class="stat-card">
+                    <h3>Departments</h3>
+                    <p id="totalDepartments">0</p>
+                </div>
+                <div class="stat-card">
+                    <h3>Positions</h3>
+                    <p id="totalPositions">0</p>
+                </div>
+                <div class="stat-card">
+                    <h3>Active Employees</h3>
+                    <p id="activeEmployees">0</p>
+                </div>
+            </div>
+            
+            <div class="recent-employees">
+                <h2>Recent Employees</h2>
+                <div id="recentEmployeesList"></div>
+            </div>
+        </main>
+    </div>
+    
+    <script src="dashboard.js"></script>
+</body>
+</html>

@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ARM HR - Positions</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <nav class="sidebar">
+            <div class="sidebar-header">
+                <h2>ARM HR</h2>
+            </div>
+            <ul class="sidebar-menu">
+                <li><a href="/dashboard">Dashboard</a></li>
+                <li><a href="/employees">Employees</a></li>
+                <li><a href="/departments">Departments</a></li>
+                <li><a href="/positions" class="active">Positions</a></li>
+                <li><a href="/profile">Profile</a></li>
+                <li><a href="/admin" id="adminLink" style="display: none;">Administration</a></li>
+                <li><a href="/logout">Logout</a></li>
+            </ul>
+        </nav>
+        
+        <main class="main-content">
+            <header class="header">
+                <h1>Positions Management</h1>
+                <div class="user-info">
+                    <span id="currentUser"></span>
+                </div>
+            </header>
+            
+            <div class="toolbar">
+                <button id="addPositionBtn" class="btn-primary">Add Position</button>
+            </div>
+            
+            <div class="table-container">
+                <table id="positionsTable">
+                    <thead>
+                        <tr>
+                            <th>Title</th>
+                            <th>Description</th>
+                            <th>Department</th>
+                            <th>Created At</th>
+                            <th>Actions</th>
+                        </tr>
+                    </thead>
+                    <tbody id="positionsTableBody">
+                    </tbody>
+                </table>
+            </div>
+        </main>
+    </div>
+    
+    <div id="positionModal" class="modal">
+        <div class="modal-content">
+            <span class="close">&times;</span>
+            <h2 id="modalTitle">Add Position</h2>
+            <form id="positionForm">
+                <div class="form-group">
+                    <label for="positionTitle">Title:</label>
+                    <input type="text" id="positionTitle" name="title" required>
+                </div>
+                <div class="form-group">
+                    <label for="positionDescription">Description:</label>
+                    <textarea id="positionDescription" name="description"></textarea>
+                </div>
+                <div class="form-group">
+                    <label for="positionDepartment">Department:</label>
+                    <select id="positionDepartment" name="department_id" required>
+                        <option value="">Select Department</option>
+                    </select>
+                </div>
+                <div class="form-actions">
+                    <button type="submit" class="btn-primary">Save</button>
+                    <button type="button" class="btn-secondary" id="cancelPositionBtn">Cancel</button>
+                </div>
+            </form>
+        </div>
+    </div>
+    
+    <script src="positions.js"></script>
+</body>
+</html>
